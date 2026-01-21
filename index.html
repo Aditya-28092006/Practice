@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vidyavardhini's College of Engineering (VCET)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root {
+      --primary: #1457a7;
+      --primary-light: #1976d2;
+      --accent: #ffb300;
+      --background: #f6faff;
+      --shadow: 0 6px 18px rgba(20,87,167,0.12);
+      --border-radius: 9px;
+      --text: #19304a;
+    }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: var(--background);
+      color: var(--text);
+      font-size: 1.05rem;
+    }
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 2rem .5rem 1.3rem .5rem;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(20,87,167,0.08);
+      border-bottom-left-radius: var(--border-radius);
+      border-bottom-right-radius: var(--border-radius);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+      font-weight: 600;
+      letter-spacing: 1.3px;
+    }
+    nav {
+      margin-top: 1rem;
+      display: flex;
+      justify-content: center;
+      gap: 1.1rem;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 1.12rem;
+      padding: .32em 1em;
+      border-radius: 17px;
+      transition: background .17s, color .17s;
+    }
+    nav a:hover, nav a:focus {
+      background: var(--accent);
+      color: var(--primary);
+    }
+    main {
+      max-width: 880px;
+      margin: 2.3rem auto;
+      background: #fff;
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow);
+      padding: 2.3rem 2.1rem 2rem 2.1rem;
+    }
+    section {
+      margin-bottom: 2rem;
+    }
+    h2 {
+      color: var(--primary);
+      font-size: 1.32rem;
+      margin-top: 0;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+    .highlights {
+      background: #e7f2ff;
+      border-left: 5px solid var(--accent);
+      padding: 1.1em 1.5em;
+      border-radius: 7px;
+      margin-top: 1.2em;
+    }
+    ul, ol {
+      margin-top: .7em;
+      margin-bottom: .7em;
+      padding-left: 1.15em;
+    }
+    .cta {
+      display: inline-block;
+      margin-top: 1.3rem;
+      padding: .60em 2.1em;
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 22px;
+      font-size: 1.03rem;
+      text-decoration: none;
+      font-weight: 500;
+      transition: background 0.18s;
+    }
+    .cta:hover, .cta:focus {
+      background: var(--primary-light);
+    }
+    address {
+      font-style: normal;
+      background: #f0f5fa;
+      padding: .7em 1em;
+      border-radius: 5px;
+      margin-bottom: 1em;
+      display: inline-block;
+    }
+    form {
+      background: #f8fafc;
+      border: 1px solid #dde6f5;
+      border-radius: 7px;
+      padding: 1.2em 1em .8em 1em;
+      max-width: 430px;
+      margin-top: 1em;
+    }
+    fieldset {
+      border: none;
+      padding: 0;
+      margin: 0;
+    }
+    legend {
+      font-weight: 500;
+      color: var(--primary);
+      margin-bottom: 1em;
+      font-size: 1.07em;
+    }
+    label {
+      display: block;
+      margin-top: .8em;
+      font-weight: 500;
+      color: var(--primary-light);
+    }
+    input, textarea {
+      width: 96%;
+      padding: .38em .7em;
+      border: 1px solid #cbd6e2;
+      border-radius: 5px;
+      margin-bottom: .8em;
+      font-size: 1em;
+      font-family: inherit;
+      background: #fbfcff;
+    }
+    input:focus, textarea:focus {
+      border-color: var(--primary);
+      outline: none;
+      background: #f5faff;
+    }
+    button[type="submit"].cta {
+      width: 100%;
+      margin-top: 1em;
+      font-size: 1.05em;
+    }
+    footer {
+      background: var(--primary);
+      color: #fff;
+      text-align: center;
+      padding: 0.9rem 0;
+      border-top-left-radius: var(--border-radius);
+      border-top-right-radius: var(--border-radius);
+      margin-top: 2.2rem;
+      font-size: .97em;
+      letter-spacing: .02em;
+    }
+    @media (max-width: 600px) {
+      main {
+        padding: 1.1rem;
+      }
+      header h1 { font-size: 1.3rem; }
+      section { margin-bottom: 1.3rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Vidyavardhini's College of Engineering (VCET)</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#about">About</a>
+      <a href="#departments">Departments</a>
+      <a href="#facilities">Facilities</a>
+      <a href="#contact">Contact</a>
+      <a href="#admissions">Admissions</a>
+    </nav>
+  </header>
+  <main>
+    <section id="about">
+      <h2>About VCET</h2>
+      <p>
+        Vidyavardhini's College of Engineering & Technology, established in 1994, is affiliated to the University of Mumbai and approved by AICTE. VCET is committed to fostering innovation, academic excellence, and holistic development, producing competent engineers who contribute to society.
+      </p>
+      <div class="highlights">
+        <strong>Highlights:</strong>
+        <ul>
+          <li>State-of-the-art campus in Vasai</li>
+          <li>Accredited courses and experienced faculty</li>
+          <li>Vibrant student chapters and technical clubs</li>
+          <li>Consistent placement in reputed companies</li>
+        </ul>
+      </div>
+    </section>
+    <section id="departments">
+      <h2>Departments</h2>
+      <ul>
+        <li>Computer Engineering</li>
+        <li>Electronics & Telecommunication Engineering</li>
+        <li>Information Technology</li>
+        <li>Mechanical Engineering</li>
+        <li>Civil Engineering</li>
+        <li>Artificial Intelligence & Data Science</li>
+      </ul>
+    </section>
+    <section id="facilities">
+      <h2>Facilities</h2>
+      <ul>
+        <li>Modern laboratories and workshops</li>
+        <li>Well-stocked library and digital resources</li>
+        <li>Sports complex and recreation areas</li>
+        <li>Wi-Fi enabled campus</li>
+        <li>Auditorium and seminar halls</li>
+        <li>Cafeteria & hostel facility</li>
+      </ul>
+    </section>
+    <section id="admissions">
+      <h2>Admissions</h2>
+      <p>
+        Admission to VCET is conducted as per government guidelines through CAP rounds.<br>
+        <strong>Eligibility:</strong> Passed HSC with PCM; MHT-CET/JEE Main score required.
+      </p>
+      <a class="cta" href="#">Apply Now</a>
+    </section>
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <address>
+        Vidyavardhini's College of Engineering & Technology <br>
+        Near Vasai Road Railway Station (West), Vasai (W), Palghar - 401202, Maharashtra, India.<br>
+        <a href="tel:+912502336338">Tel: +91-250-2336338</a><br>
+        <a href="mailto:vcet@vcet.edu.in">vcet@vcet.edu.in</a>
+      </address>
+      <form>
+        <fieldset>
+          <legend>Quick Inquiry</legend>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+          <label for="query">Message</label>
+          <textarea id="query" name="query" rows="3" required></textarea>
+          <button type="submit" class="cta">Send</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <small>&copy; 2026 Vidyavardhini's College of Engineering & Technology. All rights reserved.</small>
+  </footer>
+</body>
+</html>
